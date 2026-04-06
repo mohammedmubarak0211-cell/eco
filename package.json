@@ -1,0 +1,27 @@
+{
+  "name": "food-management-system",
+  "version": "1.0.0",
+  "description": "A smart food management system",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "npm start"
+  },
+  "keywords": [
+    "food",
+    "management",
+    "donation"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "body-parser": "^1.20.2",
+    "uuid": "^9.0.0",
+    "mongoose": "^7.5.0",
+    "mongodb-memory-server": "^8.13.2",
+    "jsonwebtoken": "^9.0.0",
+    "bcryptjs": "^2.4.3"
+  }
+}

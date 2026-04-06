@@ -1,0 +1,109 @@
+{
+  "foods": [
+    {
+      "id": "sample-1",
+      "itemName": "Fresh Apples",
+      "category": "Fruits",
+      "quantity": 50,
+      "expiryDate": "2026-03-15",
+      "location": "Warehouse A, Shelf 2",
+      "condition": "Good",
+      "description": "Fresh crisp apples, ready for distribution",
+      "dateAdded": "2026-02-26T10:00:00Z",
+      "status": "Available"
+    },
+    {
+      "id": "sample-2",
+      "itemName": "Organic Spinach",
+      "category": "Vegetables",
+      "quantity": 30,
+      "expiryDate": "2026-03-01",
+      "location": "Cold Storage B",
+      "condition": "Good",
+      "description": "Fresh organic spinach, vacuum sealed",
+      "dateAdded": "2026-02-26T10:15:00Z",
+      "status": "Available"
+    },
+    {
+      "id": "sample-3",
+      "itemName": "Whole Wheat Bread",
+      "category": "Grains",
+      "quantity": 20,
+      "expiryDate": "2026-02-28",
+      "location": "Shelf 1",
+      "condition": "Good",
+      "description": "Freshly baked whole wheat bread",
+      "dateAdded": "2026-02-26T10:30:00Z",
+      "status": "Available"
+    },
+    {
+      "id": "sample-4",
+      "itemName": "Almonds (Nutritious Mix)",
+      "category": "Protein",
+      "quantity": 15,
+      "expiryDate": "2026-08-26",
+      "location": "Storage Cabinet C",
+      "condition": "Good",
+      "description": "Mixed nuts package with almonds and cashews",
+      "dateAdded": "2026-02-26T10:45:00Z",
+      "status": "Available"
+    },
+    {
+      "id": "sample-5",
+      "itemName": "Orange Juice",
+      "category": "Beverages",
+      "quantity": 25,
+      "expiryDate": "2026-03-20",
+      "location": "Cooler Unit 1",
+      "condition": "Good",
+      "description": "Fresh pressed orange juice, no added sugar",
+      "dateAdded": "2026-02-26T11:00:00Z",
+      "status": "Available"
+    },
+    {
+      "id": "sample-6",
+      "itemName": "Greek Yogurt",
+      "category": "Dairy",
+      "quantity": 40,
+      "expiryDate": "2026-03-10",
+      "location": "Refrigerator 2",
+      "condition": "Good",
+      "description": "Plain Greek yogurt, protein-rich",
+      "dateAdded": "2026-02-26T11:15:00Z",
+      "status": "Available"
+    },
+    {
+      "id": "sample-7",
+      "itemName": "Cooked Rice & Vegetables",
+      "category": "Prepared Food",
+      "quantity": 12,
+      "expiryDate": "2026-02-27",
+      "location": "Food Storage 1",
+      "condition": "Good",
+      "description": "Brown rice with mixed vegetables, ready to eat",
+      "dateAdded": "2026-02-26T11:30:00Z",
+      "status": "Available"
+    },
+    {
+      "id": "1f17eaa5-84c0-4bbd-aec7-1b7863004be5",
+      "itemName": "Automated Test Donation",
+      "category": "Fruits",
+      "quantity": 3,
+      "expiryDate": "",
+      "location": "Test Location",
+      "condition": "Good",
+      "description": "Submitted by automated test",
+      "dateAdded": "2026-02-26T17:30:31.240Z",
+      "status": "Available"
+    }
+  ],
+  "categories": [
+    "Fruits",
+    "Vegetables",
+    "Dairy",
+    "Grains",
+    "Protein",
+    "Beverages",
+    "Prepared Food"
+  ]
+}
